@@ -1,0 +1,5 @@
+{
+  "name": " Orbital Air Command",
+  "description": "A sci-fi themed air quality monitor for space habitats. Predicts survival time based on SGP30 sensor data (eCO2, TVOC) and provides AI-driven life support analysis.",
+  "requestFramePermissions": []
+}
